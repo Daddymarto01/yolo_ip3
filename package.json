@@ -1,0 +1,24 @@
+{
+  "name": "yolo",
+  "version": "1.0.0",
+  "description": "This project involved the containerization and deployment of a full-stack yolo application using Docker.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daddymarto01/yolo_odongo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Daddymarto01/yolo_odongo/issues"
+  },
+  "homepage": "https://github.com/Daddymarto01/yolo_odongo#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
